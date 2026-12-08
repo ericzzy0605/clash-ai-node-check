@@ -1,0 +1,27 @@
+# Installed dependencies and local output
+node_modules/
+*.zip
+*.log
+*.bak
+coverage/
+results/
+reports/
+.cache/
+
+# Never publish local credentials, subscriptions, or generated Clash settings
+.env
+.env.*
+!.env.example
+profiles/
+config.yaml
+clash-verge.yaml
+profiles.yaml
+verge.yaml
+dns_config.yaml
+
+# Editor and OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

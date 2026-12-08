@@ -1,0 +1,10 @@
+{
+  "name": "clash-ai-node-check",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Read-only Clash Verge discovery and isolated Gemini/Claude network checks",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node check.cjs", "test": "node --test test/*.test.cjs" },
+  "dependencies": { "yaml": "2.9.1" }
+}
